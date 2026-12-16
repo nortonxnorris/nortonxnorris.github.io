@@ -141,7 +141,6 @@ Step-by-step guides from real customer work. Pick the problem you have today.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/nortonxnorris/Copilot-and-AI"><img src="assets/data-security-ai.jpg" alt="Data Security and Compliance for AI" width="100%"/></a>
 <h3><a href="https://github.com/nortonxnorris/Copilot-and-AI">Data Security and Compliance for AI</a></h3>
 <p>Discover, classify and protect data before AI ever touches it.</p>
 <ul>
@@ -149,7 +148,6 @@ Step-by-step guides from real customer work. Pick the problem you have today.
 </ul>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/nortonxnorris/Purview-Information-Protection"><img src="assets/information-protection.jpg" alt="Information Protection" width="100%"/></a>
 <h3><a href="https://github.com/nortonxnorris/Purview-Information-Protection">Information Protection</a></h3>
 <p>Labels, classifiers, DLP and insider risk, done the practical way.</p>
 <ul>
@@ -162,7 +160,6 @@ Step-by-step guides from real customer work. Pick the problem you have today.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/nortonxnorris/Purview-Data-Lifecycle-Management"><img src="assets/data-lifecycle.jpg" alt="Data Lifecycle Management" width="100%"/></a>
 <h3><a href="https://github.com/nortonxnorris/Purview-Data-Lifecycle-Management">Data Lifecycle Management</a></h3>
 <p>Keep what you must, defensibly delete what you don't.</p>
 <ul>
@@ -170,7 +167,6 @@ Step-by-step guides from real customer work. Pick the problem you have today.
 </ul>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/nortonxnorris/Email-Security"><img src="assets/email-security.jpg" alt="Email Security" width="100%"/></a>
 <h3><a href="https://github.com/nortonxnorris/Email-Security">Email Security</a></h3>
 <p>Phishing response with Microsoft Defender for Office 365, from first report to containment.</p>
 <ul>
