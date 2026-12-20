@@ -3,5 +3,6 @@ description: "Microsoft Purview consultant helping organizations find and fix da
 url: "https://nortonxnorris.github.io"
 image: /assets/preview.png
 author: Norton Norris
+tagline: "Purview consultant for AI-ready data security"
 twitter:
   card: summary_large_image
