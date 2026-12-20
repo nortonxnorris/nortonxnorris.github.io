@@ -1,8 +1,11 @@
-title: "Norton Norris | Microsoft Purview & Data Security"
-description: "Microsoft Purview consultant helping organizations find and fix data oversharing, protect sensitive data and get ready for Copilot and AI agents. Field guides, playbooks and notes from real deployments."
+title: "Norton Norris · Microsoft Purview & Data Security"
+tagline: "Microsoft Purview Consultant for AI-Ready Data Security"
+description: "Microsoft Purview consultant helping organizations find and fix data oversharing, protect sensitive data, and get ready for Microsoft 365 Copilot and AI agents. Field guides, playbooks, and notes from real deployments."
 url: "https://nortonxnorris.github.io"
-image: /assets/preview.png
-author: Norton Norris
-tagline: "Purview consultant for AI-ready data security"
-twitter:
-  card: summary_large_image
+author: "Norton Norris"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/preview.png
